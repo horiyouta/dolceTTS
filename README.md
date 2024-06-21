@@ -1,8 +1,8 @@
 ---
-title: DolceTTS
-emoji: 📈
+title: Chino TTS
+emoji: ☕🐰🎤
 colorFrom: gray
-colorTo: indigo
+colorTo: yellow
 sdk: docker
 pinned: false
 ---
