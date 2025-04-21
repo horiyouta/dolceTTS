@@ -5,6 +5,8 @@ https://github.com/litagin02/Style-Bert-VITS2-Editor
 をビルドしてできあがったファイルをWebフォルダに入れて実行する。
 
 TODO: リファクタリングやドキュメンテーションやAPI整理、辞書周りの改善などが必要。
+
+2025/04/21
 """
 
 import argparse
