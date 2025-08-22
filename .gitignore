@@ -32,3 +32,11 @@ safetensors.ipynb
 
 # pyopenjtalk's dictionary
 *.dic
+
+model_assets/ティラミス/tiramisu_e38_s1000.safetensors
+model_assets/ティラミス/tiramisu_e75_s2000.safetensors
+model_assets/タルト/tart_e48_s1000.safetensors
+model_assets/タルト/tart_e96_s2000.safetensors
+model_assets/oユキミo/yukimi_e46_s1000.safetensors
+model_assets/oユキミo/yukimi_e91_s2000.safetensors
+bert/deberta-v2-large-japanese-char-wwm/pytorch_model.bin
